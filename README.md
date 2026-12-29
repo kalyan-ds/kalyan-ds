@@ -16,27 +16,29 @@
 I’m a third-year B.Tech student in Computer Science and Engineering (AI & Data Science) at **Swami Vivekanandha Institute of Technology**, graduating in **2028**. I’m studying advanced data science, with a particular interest in how data moves from SQL databases into machine learning applications.
 
 ## Featured projects
+## Featured projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/kalyan-ds/spotify-retention-platform"><img alt="CHURN PREDICTION" src="https://img.shields.io/badge/CHURN_PREDICTION-075985?style=for-the-badge"></a>
-<h3><a href="https://github.com/kalyan-ds/spotify-retention-platform">Spotify Retention Platform</a></h3>
-<p>Which subscribers might leave, and why? My dashboard pairs each churn score with the factors that influenced it. I used synthetic subscriber data for this independent project.</p>
+<a href="https://github.com/kalyan-ds/spotify-retention-platform"><img src="./spotify-cover.png" width="100%" alt="Spotify Retention Intelligence — illustrated churn forecast using synthetic data"></a>
+<h3>Spotify Retention Platform</h3>
+<p>I built a dashboard that estimates subscriber churn risk and uses SHAP to explain each prediction. This independent project uses synthetic data.</p>
 <p><sub>XGBoost · SHAP · FastAPI · MySQL · React</sub></p>
 <strong><a href="https://github.com/kalyan-ds/spotify-retention-platform">View code ↗</a></strong>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/kalyan-ds/AI-Career-Intelligence-Platform"><img alt="APPLIED NLP" src="https://img.shields.io/badge/APPLIED_NLP-0E7490?style=for-the-badge"></a>
-<h3><a href="https://github.com/kalyan-ds/AI-Career-Intelligence-Platform">AI Career Intelligence Platform</a></h3>
-<p>What should I practice before an interview? I built an app that highlights résumé gaps, simulates interviews and gives feedback on answers.</p>
-<p><sub>Python · Streamlit · Whisper · NLP</sub></p>
+<a href="https://github.com/kalyan-ds/AI-Career-Intelligence-Platform"><img src="./career-cover.png" width="100%" alt="AI Career Intelligence Platform — illustrated résumé match and voice interview"></a>
+<h3>AI Career Intelligence Platform</h3>
+<p>I built a tool that extracts skills from a résumé and generates practice questions. Users can record answers and track scores across interviews.</p>
+<p><sub>Python · Streamlit · NLP · Whisper</sub></p>
 <strong><a href="https://github.com/kalyan-ds/AI-Career-Intelligence-Platform">View code ↗</a> · <a href="https://ai-career-intelligence-platform-pilot.streamlit.app/">Try the demo ↗</a></strong>
 </td>
 </tr>
 </table>
 
-<details>
+
+
 <summary><strong>Explore four more data science projects</strong></summary>
 
 | Project | Question I explored | Approach |
