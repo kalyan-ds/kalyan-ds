@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.webp" width="100%"
+  <img src="./banner.png" width="100%"
        alt="Byreddy Kalyan Reddy" />
 </div>
 
