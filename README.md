@@ -16,7 +16,6 @@
 I’m a third-year B.Tech student in Computer Science and Engineering (AI & Data Science) at **Swami Vivekanandha Institute of Technology**, graduating in **2028**. I’m studying advanced data science, with a particular interest in how data moves from SQL databases into machine learning applications.
 
 ## Featured projects
-## Featured projects
 
 <table>
 <tr>
