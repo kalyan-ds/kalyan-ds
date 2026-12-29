@@ -1,4 +1,13 @@
 <div align="center">
+  <img src="./banner.webp" width="100%"
+       alt="Byreddy Kalyan Reddy" />
+</div>
+
+<br>
+
+
+
+<div align="center">
 
 # Hi 👋 I'm Byreddy Kalyan Reddy
 
