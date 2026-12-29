@@ -43,7 +43,7 @@ I’m a third-year B.Tech student in Computer Science and Engineering (AI & Data
 | Project | Question I explored | Approach |
 | --- | --- | --- |
 | [Scam message detection](https://github.com/kalyan-ds/AI-Scam-Message-Detector) | Can word patterns help flag suspicious messages? | TF-IDF and logistic regression |
-| [Credit card fraud detection](https://github.com/kalyan-ds/OIBSIP/tree/main/kalyanreddy_task05) | Which transactions look unusual? | Random Forest and Isolation Forest |
+| [Credit card fraud detection](https://github.com/kalyan-ds/OIBSIP/tree/main/kalyanreddy_task07) | Which transactions look unusual? | Logistic regression and Random Forest |
 | [Customer segmentation](https://github.com/kalyan-ds/OIBSIP/tree/main/kalyanreddy_task02) | Which customers share similar buying habits? | K-means clustering |
 | [Retail sales analysis](https://github.com/kalyan-ds/OIBSIP/tree/main/kalyanreddy_task01) | How do sales vary across products and time? | Pandas, Seaborn and Matplotlib |
 
